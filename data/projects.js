@@ -69,7 +69,10 @@ window.PROJECTS = [
       images: [
         { src: "16-program.jpg", caption: "불 · 물 · 풀, 프로그램 분류", col: [1, 5], inv: true },
         { src: "18-nave-collage.jpg", caption: "물의 네이브 분해 콜라주", col: [7, 5], dy: 8 },
-        { src: "20-exploded-iso.jpg", caption: "분해 아이소메트릭", col: [1, 12], inv: true }
+        { src: "20-exploded-iso.jpg", caption: "분해 아이소메트릭", col: [1, 12], inv: true },
+        { src: "49-monastery.jpg", caption: "수도원, 공동 주거의 원형", col: [1, 5], inv: true },
+        { src: "47-thoronet-wormseye.jpg", caption: "르 토로네 수도원 웜즈아이 1:250, 여지와의 비교", col: [7, 5], dy: 6, inv: true },
+        { src: "46-mass-process.jpg", caption: "매스 프로세스", col: [1, 12], inv: true }
       ]
     },
     {
@@ -86,19 +89,49 @@ window.PROJECTS = [
       ]
     },
     {
-      kind: "drawing", title: "도면",
-      text: ["땅 아래에는 물의 네이브를, 지상에는 불과 풀의 공공층을, 그 위에는 회랑을 따라 셀을 쌓습니다."],
+      kind: "drawing", title: "배치와 평면",
+      text: ["땅 아래에는 물의 네이브를, 지상에는 불과 풀의 공공층을, 그 위에는 회랑을 따라 셀을 쌓습니다. 지하 1층부터 7층 펜트하우스, 지붕까지 한 층씩 올라가며 셀과 회랑, 중정의 관계가 바뀝니다."],
       layout: "free",
       images: [
         { src: "15-site-plan.jpg", caption: "배치도 1:500", col: [1, 5], inv: true },
-        { src: "17-wormseye.jpg", caption: "1층 웜즈아이 뷰", col: [6, 7], dy: 6, inv: "dark" },
-        { src: "25-plan-b1.jpg", caption: "지하 1층 평면도", col: [1, 12] },
-        { src: "26-plan-1f.jpg", caption: "1층 평면도", col: [1, 12], inv: true },
+        { src: "17-wormseye.jpg", caption: "1층 웜즈아이 뷰 1:350", col: [6, 7], dy: 6, inv: "dark" },
+        { src: "25-plan-b1.jpg", caption: "지하 1층 평면도 · 물의 네이브와 주차장", col: [1, 12], inv: true },
+        { src: "26-plan-1f.jpg", caption: "1층 평면도 · 클로이스터, 화덕 라운지, 이벤트 스트리트", col: [1, 12], inv: true },
         { src: "27-plan-2f.jpg", caption: "2층 평면도", col: [1, 6], inv: true },
-        { src: "28-plan-4f.jpg", caption: "4층 평면도", col: [7, 6], inv: true },
+        { src: "28-plan-3f.jpg", caption: "3층 평면도", col: [7, 6], inv: true },
+        { src: "31-plan-4f.jpg", caption: "4층 평면도", col: [1, 6], inv: true },
+        { src: "32-plan-5f.jpg", caption: "5층 평면도", col: [7, 6], inv: true },
+        { src: "33-plan-6f.jpg", caption: "6층 평면도", col: [1, 6], inv: true },
+        { src: "34-plan-7f.jpg", caption: "7층 평면도 · 펜트하우스", col: [7, 6], inv: true },
+        { src: "35-plan-roof.jpg", caption: "지붕 평면도", col: [1, 6], inv: true },
+        { src: "36-penthouse.jpg", caption: "7층 펜트하우스 확대 평면 1:100", col: [7, 6], inv: true },
+        { src: "48-spa-plan.jpg", caption: "물의 네이브 확대 평면", col: [4, 6], inv: true }
+      ]
+    },
+    {
+      kind: "drawing", title: "단면",
+      text: ["지하 3층의 주차와 물의 네이브, 지상의 공공층, 회랑 위의 셀이 하나의 단면 안에서 겹칩니다. 이벤트 스트리트는 1:50 확대 단면으로 가로와 셀 사이의 켜를 확인했습니다."],   // ※
+      layout: "free",
+      images: [
         { src: "21-section-long.jpg", caption: "종단면 투시도", col: [1, 12], inv: true },
         { src: "22-section-cross.jpg", caption: "횡단면 투시도, 클로이스터", col: [1, 12], inv: true },
-        { src: "23-event-street.jpg", caption: "이벤트 스트리트 단면 투시도", col: [3, 8], inv: true }
+        { src: "37-section-s01.jpg", caption: "S-01 종단 단면 투시도 1:100 (모델 기반)", col: [1, 6], inv: true },
+        { src: "38-section-s02.jpg", caption: "S-02 횡단 단면 투시도 1:100 (모델 기반)", col: [7, 6], inv: true },
+        { src: "40-section-spa-tower.jpg", caption: "단면 투시도 A · 스파 – 타워 – 클로이스터 1:100", col: [1, 12], inv: true },
+        { src: "39-section-s03.jpg", caption: "S-03 이벤트 스트리트 확대 단면 1:50", col: [1, 7], inv: true },
+        { src: "23-event-street.jpg", caption: "이벤트 스트리트 단면 투시도", col: [8, 5], dy: 6, inv: true }
+      ]
+    },
+    {
+      kind: "detail", title: "셀 · 유닛 평면",
+      text: ["사선 셀, 복층 셀, 남측동, 스테이. 개인의 방은 작게 두고, 그 사이의 공용 공간과 회랑을 넉넉하게 남겼습니다."],   // ※
+      layout: "free",
+      images: [
+        { src: "41-unit-01.jpg", caption: "Unit 01 · 사선 셀", col: [1, 6], inv: true },
+        { src: "42-unit-02.jpg", caption: "Unit 02 · 복층 셀", col: [7, 6], dy: 6, inv: true },
+        { src: "43-unit-03.jpg", caption: "Unit 03 · 남측동", col: [1, 6], inv: true },
+        { src: "44-stay-plan.jpg", caption: "Stay · 스테이", col: [7, 6], dy: 6, inv: true },
+        { src: "45-unit-single.jpg", caption: "1인 유닛 · 꺾인 매스", col: [2, 10], inv: true }
       ]
     },
     {
