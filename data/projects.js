@@ -28,6 +28,109 @@
 
 window.PROJECTS = [
 
+/* ───────────── 00  여지 餘地 — 21세기 수도원 (설계스튜디오 6) ───────────── */
+{
+  id: "yeoji",
+  title: "여지 餘地",
+  subtitle: "The Margin — A 21st Century Monastery",
+  sentence: "서울숲과 아틀리에길 사이, 성수동의 한 블록에 1.5인 가구를 위한 21세기 수도원을 짓습니다.",
+  year: "2026",
+  period: "2026.09 – 12",                                   // ※ 기간 확인 필요
+  context: "4-2 Studio · 설계스튜디오 6",                     // ※ 학기 표기 확인 필요
+  program: "공동주택, 스테이, 근린생활 (물의 네이브 · 화덕 라운지 · 허브 테라피)",
+  site: "서울 성동구 성수동1가 685-260",
+  scale: "지하 3층 · 지상 7층 · 대지 6,789㎡",
+  look: "wide",
+  keywords: ["void", "healing", "urban", "tectonic", "memory"],   // ※ 버블 연결 확인
+  hero: "01-hero.jpg",
+  cover: "01-hero.jpg",
+  chapters: [
+    {
+      kind: "narrative", title: "잘 살기 위한, 잘 쉬기 위한",
+      text: [
+        "성수동 아틀리에길과 서울숲 사이, 도시는 한순간도 조용하지 않습니다. 골목마다 새 간판이 걸리고 팝업과 쇼룸이 계절보다 빨리 바뀝니다. 모든 것이 다 있는 동네에서, 정작 온전히 쉴 자리는 어디에 남아 있을까요.",
+        "웰니스가 도달하는 상태가 아니라 매일 고르는 행위라면, 그 행위가 머물 집의 원형을 수도원에서 찾았습니다. 혼자 있을 권리와 함께 있다는 안도가 한 지붕 아래 공존하는 집입니다."
+      ],
+      layout: "free",
+      images: [
+        { src: "11-aerial.jpg", caption: "성수동 블록 안의 여지", col: [1, 8] },
+        { src: "13-site-diagram.jpg", caption: "Fields of capital, a reserve of silence", col: [9, 4], dy: 6, inv: true },
+        { src: "14-figure-ground.jpg", caption: "피규어 그라운드 · 콘타 모형 범위", col: [3, 4], inv: true },
+        { src: "02-cloister.jpg", caption: "아틀리에길에서 본 클로이스터", col: [7, 6], dy: 4 }
+      ]
+    },
+    {
+      kind: "concept", title: "성당의 자리에 물을",
+      text: [
+        "성당의 네이브가 있던 자리에 물의 네이브를 둡니다. 땅 아래 반지름 14.3m의 스파 드럼은 두꺼운 벽돌 벽으로 도시의 소리를 끊고, 천창에서 내려오는 한 줄기 빛과 수면, 침묵만으로 감각을 되돌리는 성역이 됩니다.",
+        "불 · 물 · 풀, 세 갈래의 프로그램을 화덕 라운지와 물의 네이브, 허브 테라피로 놓고 회랑이 그 사이를 잇습니다. 아틀리에길의 소음은 남측동의 두꺼운 켜에서 한 번, 클로이스터의 회랑에서 다시 한 번 걸러지고, 중정에 이르러 침묵이 됩니다."
+      ],
+      layout: "free",
+      images: [
+        { src: "16-program.jpg", caption: "불 · 물 · 풀, 프로그램 분류", col: [1, 5], inv: true },
+        { src: "18-nave-collage.jpg", caption: "물의 네이브 분해 콜라주", col: [7, 5], dy: 8 },
+        { src: "20-exploded-iso.jpg", caption: "분해 아이소메트릭", col: [1, 12], inv: true }
+      ]
+    },
+    {
+      kind: "space", title: "불 · 물 · 풀",
+      text: [
+        "물의 네이브는 빛과 수면만 남긴 지하의 성역, 불의 방은 화덕을 중심으로 낯선 이웃이 한 테이블에 앉는 라운지, 풀의 정원은 허브를 기르고 말리고 향을 나누는 회랑입니다. 각각은 셀에서 해결할 수 없는 감각, 곧 온기와 물과 향을 맡습니다."
+      ],
+      layout: "free",
+      images: [
+        { src: "03-spa.jpg", caption: "물 — 물의 네이브", col: [1, 6] },
+        { src: "04-fire-lounge.jpg", caption: "불 — 불의 방, 화덕 라운지", col: [8, 5], dy: 10 },
+        { src: "05-herb-gallery.jpg", caption: "풀 — 풀의 정원, 허브 회랑", col: [2, 10] },
+        { src: "19-material.jpg", caption: "스파 재료 무드보드", col: [5, 8] }
+      ]
+    },
+    {
+      kind: "drawing", title: "도면",
+      text: ["땅 아래에는 물의 네이브를, 지상에는 불과 풀의 공공층을, 그 위에는 회랑을 따라 셀을 쌓습니다."],
+      layout: "free",
+      images: [
+        { src: "15-site-plan.jpg", caption: "배치도 1:500", col: [1, 5], inv: true },
+        { src: "17-wormseye.jpg", caption: "1층 웜즈아이 뷰", col: [6, 7], dy: 6, inv: "dark" },
+        { src: "25-plan-b1.jpg", caption: "지하 1층 평면도", col: [1, 12] },
+        { src: "26-plan-1f.jpg", caption: "1층 평면도", col: [1, 12], inv: true },
+        { src: "27-plan-2f.jpg", caption: "2층 평면도", col: [1, 6], inv: true },
+        { src: "28-plan-4f.jpg", caption: "4층 평면도", col: [7, 6], inv: true },
+        { src: "21-section-long.jpg", caption: "종단면 투시도", col: [1, 12], inv: true },
+        { src: "22-section-cross.jpg", caption: "횡단면 투시도, 클로이스터", col: [1, 12], inv: true },
+        { src: "23-event-street.jpg", caption: "이벤트 스트리트 단면 투시도", col: [3, 8], inv: true }
+      ]
+    },
+    {
+      kind: "space", title: "개인을 존중하면서도 연대하는 방법",
+      text: [
+        "회랑을 따라 사선 셀, 복층 셀, 남측동이 쌓이고, 골목 같은 이벤트 스트리트가 블록을 가로지릅니다. 스테이의 허브 건조 타워는 풀의 정원에서 기른 향을 말려 거리로 내보냅니다."   // ※
+      ],
+      layout: "free",
+      images: [
+        { src: "06-alley.jpg", caption: "이벤트 스트리트", col: [1, 5] },
+        { src: "07-cell-facade.jpg", caption: "사선 셀 입면", col: [7, 6], dy: 6 },
+        { src: "08-unit-02.jpg", caption: "Unit 02 · 복층 셀", col: [2, 5] },
+        { src: "09-unit-03.jpg", caption: "Unit 03 · 남측동", col: [8, 5], dy: 10 },
+        { src: "10-stay.jpg", caption: "스테이와 허브 건조 타워", col: [1, 7] },
+        { src: "24-stay-tower.jpg", caption: "허브 건조 타워 부재 해체", col: [9, 4], dy: 8 }
+      ]
+    },
+    {
+      kind: "narrative", title: "남겨 둔 땅",
+      text: [
+        "여지(餘地)는 남겨 둔 땅이라는 뜻입니다. 이 집은 더 많은 것을 채우는 대신 방을 비우고, 벽을 두껍게 하고, 물과 불과 풀의 자리를 남겼습니다. 성수동의 빠른 속도 한가운데에 느리게 남는 자리 하나를 짓는 일, 여지는 그 한 가지 제안입니다.",
+        '<a class="book-link" href="book.html?b=yeoji">여지 책 60쪽 펼쳐보기 →</a>'
+      ],
+      layout: "free",
+      images: [
+        { src: "12-courtyard.jpg", caption: "중정의 밤", col: [1, 4] },
+        { src: "30-book-cover.jpg", caption: "여지, A3 60쪽 책 표지", col: [6, 4], dy: 8 }
+      ]
+    }
+  ]
+},
+
 /* ───────────── 01  Interfacing Seoul — 밤의 콜라주, 엇갈린 배치 ───────────── */
 {
   id: "interfacing-seoul",

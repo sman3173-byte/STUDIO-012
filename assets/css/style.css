@@ -333,6 +333,8 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .book .sheet .front::after, .book .sheet .back::after { content: ""; position: absolute; inset: 0; pointer-events: none; }
 .book .sheet .front::after { background: linear-gradient(to right, rgba(0,0,0,.16), transparent 7%); }
 .book .sheet .back::after { background: linear-gradient(to left, rgba(0,0,0,.16), transparent 7%); }
+.book .face.blank { background: transparent; }
+.book.is-spread .base:has(.blank) { box-shadow: none; }
 .book .spine { position: absolute; top: 0; bottom: 0; left: 50%; width: 1px; background: rgba(0,0,0,.2); z-index: 60; pointer-events: none; }
 .book.is-single { overflow: hidden; }
 .book .track { display: flex; height: 100%; transition: transform .7s var(--ease); }
@@ -377,3 +379,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; scroll-behavior: auto !important; }
 }
+
+/* 프로젝트 글 안의 책 링크 */
+.chapter .body a.book-link { display: inline-block; margin-top: 6px; font-family: var(--sans); font-size: 12px; letter-spacing: .06em; color: var(--title); border-bottom: 1px solid currentColor; padding-bottom: 2px; }
+.chapter .body a.book-link:hover { opacity: .7; }
