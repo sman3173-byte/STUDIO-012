@@ -6,13 +6,18 @@
      pages: 앞뒤 빈 쪽(null)을 포함한 쪽 목록 (반드시 짝수). ratio: 한 쪽 가로/세로 */
   const num = (dir, n) => `assets/book/${dir}page-${String(n).padStart(2, "0")}.jpg`;
   const BOOKS = {
-    main:  { title: "Touching Emotions, Selected Works 2024 – 2025", ratio: 1323 / 1871,
+    main:  { label: "Portfolio", note: "2024 – 2025", title: "Touching Emotions, Selected Works 2024 – 2025", ratio: 1323 / 1871,
              pages: Array.from({ length: 20 }, (_, i) => num("", i + 1)) },
     // 여지: A3 세로 60쪽 단면 PDF. 1쪽(표지)은 오른쪽에 혼자, 2–3쪽부터 펼침면
-    yeoji: { title: "여지 餘地 — The Margin, A 21st Century Monastery · 2026", ratio: 1331 / 1901,
+    yeoji: { label: "여지 餘地", note: "2026 · Studio 6", title: "여지 餘地 — The Margin, A 21st Century Monastery · 2026", ratio: 1331 / 1901,
              pages: [null, ...Array.from({ length: 60 }, (_, i) => num("yeoji/", i + 1)), null] }
   };
-  const B = BOOKS[new URLSearchParams(location.search).get("b")] || BOOKS.main;
+  const key = BOOKS[new URLSearchParams(location.search).get("b")] ? new URLSearchParams(location.search).get("b") : "main";
+  const B = BOOKS[key];
+  /* 책 카테고리 탭 — BOOKS 에 책을 추가하면 탭도 자동으로 생깁니다 */
+  const tabs = document.getElementById("book-tabs");
+  if (tabs) tabs.innerHTML = Object.entries(BOOKS).map(([k, b]) =>
+    `<a href="book.html${k === "main" ? "" : "?b=" + k}"${k === key ? ' aria-current="page"' : ""}>${b.label}<small>${b.note}</small></a>`).join("");
   const head = document.querySelector(".book-head h1"); if (head) head.textContent = B.title;
   if (B !== BOOKS.main) document.title = B.title.split(" — ")[0] + " — STUDIO 012";
   const PAGES = B.pages, TOTAL = PAGES.length;   // 반드시 짝수
@@ -57,7 +62,7 @@
 
   function layout() {
     const m = innerWidth > 820 ? "spread" : "single";
-    const availH = innerHeight - 200, availW = Math.min(1500, el.parentElement.clientWidth - 2 * parseFloat(getComputedStyle(el.parentElement).paddingLeft));
+    const availH = innerHeight - 250, availW = Math.min(1500, el.parentElement.clientWidth - 2 * parseFloat(getComputedStyle(el.parentElement).paddingLeft));
     const ratio = B.ratio;
     if (m !== mode) {
       if (m === "single") single = mode === "spread" ? Math.max(0, REAL.findIndex(n => n >= 2 * spread + 1)) : 0;
